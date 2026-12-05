@@ -1,0 +1,402 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="House Hunter Properties Limited - Discover premium apartments, shortlets, lands and property management services in Abuja.">
+
+  <title>HOUSE HUNTER | Premium Properties & Shortlets</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="topbar">
+    <p>HOUSE HUNTER PROPERTIES LIMITED</p>
+    <p>Trusted Real Estate Agency in Abuja 🇳🇬</p>
+  </div>
+
+  <header class="header">
+    <a href="#" class="logo">
+      HOUSE<span>HUNTER</span>
+      <small>PROPERTIES LIMITED</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navbar" id="navbar">
+      <a href="#home">Home</a>
+      <a href="#properties">Properties</a>
+      <a href="#shortlets">Shortlets</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+      <a href="#properties" class="nav-btn">Explore Properties</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow">YOUR PROPERTY. YOUR COMFORT.</span>
+
+        <h1>Find a Place<br>You'll Love to <span>Call Home.</span></h1>
+
+        <p>
+          Discover exceptional apartments, luxury shortlets and
+          premium properties across Abuja with House Hunter.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#properties" class="btn gold-btn">Explore Properties</a>
+          <a href="#shortlets" class="btn outline-btn">Explore Shortlets</a>
+        </div>
+
+        <div class="hero-trust">
+          <span>✓ Verified Listings</span>
+          <span>✓ Professional Service</span>
+          <span>✓ Easy Inspection Booking</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-section">
+      <div class="search-heading">
+        <span>FIND YOUR NEXT PROPERTY</span>
+        <h2>What Are You Looking For?</h2>
+      </div>
+
+      <form class="search-box" id="propertySearch">
+        <div class="search-field">
+          <label for="propertyType">Property Type</label>
+          <select id="propertyType">
+            <option value="all">All Properties</option>
+            <option value="apartment">Apartments</option>
+            <option value="shortlet">Shortlets</option>
+            <option value="house">Houses</option>
+            <option value="land">Lands</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label for="location">Preferred Location</label>
+          <select id="location">
+            <option value="all">All Locations</option>
+            <option value="apo">Apo</option>
+            <option value="gwarinpa">Gwarinpa</option>
+            <option value="katampe">Katampe</option>
+            <option value="maitama">Maitama</option>
+            <option value="wuse">Wuse</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label for="purpose">Purpose</label>
+          <select id="purpose">
+            <option value="all">Any Purpose</option>
+            <option value="rent">For Rent</option>
+            <option value="sale">For Sale</option>
+            <option value="stay">Short Stay</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn gold-btn search-btn">Search Properties</button>
+      </form>
+    </section>
+
+    <section class="section properties-section" id="properties">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow dark-eyebrow">EXPLORE OUR COLLECTION</span>
+          <h2>Featured Properties</h2>
+          <p>Discover beautiful spaces in some of Abuja's finest locations.</p>
+        </div>
+        <a href="#contact" class="text-link">Find a Property →</a>
+      </div>
+
+      <div class="property-grid" id="propertyGrid">
+
+        <article class="property-card" data-type="apartment" data-location="apo" data-purpose="rent">
+          <div class="property-image">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900" alt="Modern luxury apartment">
+            <span class="property-tag">FOR RENT</span>
+            <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+          </div>
+          <div class="property-info">
+            <span class="property-location">📍 APO, ABUJA</span>
+            <h3>Modern Luxury Apartment</h3>
+            <div class="property-features">
+              <span>🛏 2 Bedrooms</span>
+              <span>🚿 2 Bathrooms</span>
+            </div>
+            <div class="property-bottom">
+              <strong>Enquire for Price</strong>
+              <button class="details-btn" data-property="Modern Luxury Apartment">View Details</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="apartment" data-location="gwarinpa" data-purpose="rent">
+          <div class="property-image">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900" alt="Elegant apartment interior">
+            <span class="property-tag">POPULAR</span>
+            <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+          </div>
+          <div class="property-info">
+            <span class="property-location">📍 GWARINPA, ABUJA</span>
+            <h3>Elegant Contemporary Home</h3>
+            <div class="property-features">
+              <span>🛏 3 Bedrooms</span>
+              <span>🚿 3 Bathrooms</span>
+            </div>
+            <div class="property-bottom">
+              <strong>Enquire for Price</strong>
+              <button class="details-btn" data-property="Elegant Contemporary Home">View Details</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="house" data-location="katampe" data-purpose="sale">
+          <div class="property-image">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900" alt="Luxury modern house">
+            <span class="property-tag">FOR SALE</span>
+            <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+          </div>
+          <div class="property-info">
+            <span class="property-location">📍 KATAMPE, ABUJA</span>
+            <h3>Premium Contemporary Residence</h3>
+            <div class="property-features">
+              <span>🛏 4 Bedrooms</span>
+              <span>🚿 4 Bathrooms</span>
+            </div>
+            <div class="property-bottom">
+              <strong>Enquire for Price</strong>
+              <button class="details-btn" data-property="Premium Contemporary Residence">View Details</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="shortlet-section" id="shortlets">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">STAY IN COMFORT</span>
+          <h2>Discover Our Luxury Shortlets</h2>
+          <p>Beautiful spaces for weekend getaways, business trips and memorable stays.</p>
+        </div>
+      </div>
+
+      <div class="shortlet-grid">
+
+        <article class="shortlet-card">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900" alt="Luxury shortlet living room">
+          <div class="shortlet-content">
+            <span>📍 ABUJA</span>
+            <h3>Luxury Executive Shortlet</h3>
+            <p>Beautiful interiors • Fully furnished • Modern comfort</p>
+            <button class="details-btn" data-property="Luxury Executive Shortlet">View Apartment</button>
+          </div>
+        </article>
+
+        <article class="shortlet-card">
+          <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=900" alt="Elegant furnished apartment">
+          <div class="shortlet-content">
+            <span>📍 ABUJA</span>
+            <h3>Premium City Apartment</h3>
+            <p>Stylish interiors • Comfortable stay • Modern facilities</p>
+            <button class="details-btn" data-property="Premium City Apartment">View Apartment</button>
+          </div>
+        </article>
+
+        <article class="shortlet-card">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900" alt="Modern furnished apartment">
+          <div class="shortlet-content">
+            <span>📍 ABUJA</span>
+            <h3>Modern Relaxation Suite</h3>
+            <p>Beautiful design • Relaxing atmosphere • Premium experience</p>
+            <button class="details-btn" data-property="Modern Relaxation Suite">View Apartment</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="amenities-section">
+      <div class="section-heading centered">
+        <span class="eyebrow dark-eyebrow">A BETTER STAY EXPERIENCE</span>
+        <h2>Shortlet Amenities & Facilities</h2>
+        <p>Enjoy the comfort and convenience of a home away from home.</p>
+      </div>
+
+      <div class="amenities-grid">
+        <div class="amenity">📶 <span>Free Wi-Fi</span></div>
+        <div class="amenity">❄️ <span>Air Conditioning</span></div>
+        <div class="amenity">🍳 <span>Fully Equipped Kitchen</span></div>
+        <div class="amenity">📺 <span>Smart TV</span></div>
+        <div class="amenity">🅿️ <span>Parking Space</span></div>
+        <div class="amenity">🔒 <span>Secure Environment</span></div>
+        <div class="amenity">🧹 <span>Cleaning Services</span></div>
+        <div class="amenity">🛏️ <span>Comfortable Bedrooms</span></div>
+      </div>
+      <p class="small-note">Amenities vary by property. Please confirm availability before booking.</p>
+    </section>
+
+    <section class="why-section" id="about">
+      <div class="why-image">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000" alt="Beautiful luxury property">
+      </div>
+
+      <div class="why-content">
+        <span class="eyebrow">WHY HOUSE HUNTER?</span>
+        <h2>Your Trusted Partner in Finding the Right Property.</h2>
+        <p>
+          House Hunter Properties Limited helps clients discover
+          apartments, shortlets, lands and property solutions in Abuja.
+          We make your property search easier with professional assistance.
+        </p>
+
+        <div class="why-list">
+          <div>✓ Professional Real Estate Assistance</div>
+          <div>✓ Convenient Property Inspections</div>
+          <div>✓ Shortlet & Rental Solutions</div>
+          <div>✓ Property Management Services</div>
+          <div>✓ Dedicated Customer Support</div>
+        </div>
+
+        <a href="#contact" class="btn gold-btn">Talk To Our Team</a>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-content">
+        <span class="eyebrow">PLAN YOUR NEXT STAY</span>
+        <h2>Book Your Perfect Stay in Abuja.</h2>
+        <p>Tell us your preferred dates and accommodation needs. Our team will assist you with available options.</p>
+
+        <form id="bookingForm" class="booking-form">
+          <input type="text" id="guestName" placeholder="Your Full Name" required>
+          <input type="tel" id="guestPhone" placeholder="Your Phone Number" required>
+
+          <div class="date-fields">
+            <div>
+              <label for="checkIn">Check-in Date</label>
+              <input type="date" id="checkIn" required>
+            </div>
+            <div>
+              <label for="checkOut">Check-out Date</label>
+              <input type="date" id="checkOut" required>
+            </div>
+          </div>
+
+          <select id="guestCount" required>
+            <option value="">Number of Guests</option>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5+ Guests</option>
+          </select>
+
+          <select id="stayType" required>
+            <option value="">Preferred Accommodation</option>
+            <option>1 Bedroom Apartment</option>
+            <option>2 Bedroom Apartment</option>
+            <option>3 Bedroom Apartment</option>
+            <option>Luxury Shortlet</option>
+            <option>Other</option>
+          </select>
+
+          <textarea id="bookingMessage" placeholder="Additional requests (optional)"></textarea>
+
+          <button type="submit" class="btn gold-btn">Request Booking via WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-info">
+        <span class="eyebrow dark-eyebrow">GET IN TOUCH</span>
+        <h2>Let's Find Your Perfect Property.</h2>
+        <p>Our team is ready to help you with property enquiries, inspections, shortlet reservations and management services.</p>
+
+        <div class="contact-detail">📍 Abuja, Federal Capital Territory, Nigeria</div>
+        <div class="contact-detail">✉️ househuntergroupltd@gmail.com</div>
+        <div class="contact-detail">📋 RC: 9570448</div>
+
+        <a href="https://wa.me/2349061662356" target="_blank" rel="noopener" class="btn gold-btn">Chat With Us on WhatsApp</a>
+      </div>
+
+      <div class="contact-image">
+        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1000" alt="Elegant modern home interior">
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div>
+        <a href="#" class="logo footer-logo">HOUSE<span>HUNTER</span></a>
+        <p>Your trusted real estate and property solutions partner in Abuja.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#shortlets">Shortlets</a>
+        <a href="#about">About Us</a>
+      </div>
+
+      <div>
+        <h3>Our Services</h3>
+        <a href="#properties">Property Sales</a>
+        <a href="#properties">Property Rentals</a>
+        <a href="#shortlets">Shortlet Bookings</a>
+        <a href="#about">Property Management</a>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>Abuja, Nigeria</p>
+        <p>househuntergroupltd@gmail.com</p>
+        <a href="https://wa.me/2349061662356" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 HOUSE HUNTER PROPERTIES LIMITED. All Rights Reserved.</p>
+      <p>RC: 9570448</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/2349061662356" class="floating-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">☏</a>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <div class="property-modal" id="propertyModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <img id="modalImage" src="" alt="Selected property">
+      <div class="modal-details">
+        <span class="eyebrow dark-eyebrow">HOUSE HUNTER PROPERTIES</span>
+        <h2 id="modalTitle">Property Details</h2>
+        <p>Contact our team for current availability, pricing, facilities and inspection arrangements.</p>
+        <a id="modalWhatsApp" href="https://wa.me/2349061662356" target="_blank" rel="noopener" class="btn gold-btn">Enquire on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
